@@ -1,0 +1,8 @@
+
+{
+  "name": "HexCity Interactive Map",
+  "description": "A high-performance 3D interactive city map featuring a 6-sided hexagonal snapping system, responsive UI controls, and detailed POI markers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
